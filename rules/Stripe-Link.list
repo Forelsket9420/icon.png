@@ -1,0 +1,13 @@
+# Stripe / Link
+# Quantumult X native remote filter
+# 在远程引用中设置策略组；force-policy 会覆盖下方的 proxy。
+
+host-suffix, stripe.com, proxy
+host-suffix, stripe.network, proxy
+host-suffix, stripecdn.com, proxy
+host-suffix, stripeassets.com, proxy
+host-suffix, stripefeedback.com, proxy
+host-suffix, stripe.dev, proxy
+host-suffix, stripe.events, proxy
+host-suffix, stripe.global, proxy
+host-suffix, link.com, proxy
